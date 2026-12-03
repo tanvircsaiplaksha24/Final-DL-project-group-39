@@ -1,0 +1,12 @@
+# Keep private data, local environments, model checkpoints, and generated runs out of Git.
+.venv/
+__pycache__/
+*.py[cod]
+data/
+datasets/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+outputs/
+*.log

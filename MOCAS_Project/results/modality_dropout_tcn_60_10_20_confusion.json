@@ -1,0 +1,344 @@
+{
+  "architecture": "group_specific_modality_dropout_cross_attention_residual_tcn",
+  "protocol": "within_subject_60_10_20_purged",
+  "seed": 42,
+  "participants_each_partition": {
+    "train": 21,
+    "val": 21,
+    "test": 21
+  },
+  "sequences": {
+    "train": 17446,
+    "val": 2806,
+    "test": 5767
+  },
+  "best_validation_mean_macro_f1": 0.8118952386605967,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 1.1725761277335032,
+      "validation_mean_macro_f1": 0.5962534223889022
+    },
+    {
+      "epoch": 2,
+      "loss": 1.0028000218527657,
+      "validation_mean_macro_f1": 0.6480248098311545
+    },
+    {
+      "epoch": 3,
+      "loss": 0.9004762155669076,
+      "validation_mean_macro_f1": 0.696403167975205
+    },
+    {
+      "epoch": 4,
+      "loss": 0.8180747134344918,
+      "validation_mean_macro_f1": 0.7266373987396051
+    },
+    {
+      "epoch": 5,
+      "loss": 0.7621393203735352,
+      "validation_mean_macro_f1": 0.7498049159154949
+    },
+    {
+      "epoch": 6,
+      "loss": 0.7120724473680768,
+      "validation_mean_macro_f1": 0.757905692732686
+    },
+    {
+      "epoch": 7,
+      "loss": 0.6774267724582127,
+      "validation_mean_macro_f1": 0.7675146500763034
+    },
+    {
+      "epoch": 8,
+      "loss": 0.6553753972053528,
+      "validation_mean_macro_f1": 0.7840184025218813
+    },
+    {
+      "epoch": 9,
+      "loss": 0.6288423044340951,
+      "validation_mean_macro_f1": 0.7854562184395987
+    },
+    {
+      "epoch": 10,
+      "loss": 0.618943623134068,
+      "validation_mean_macro_f1": 0.7914314136460742
+    },
+    {
+      "epoch": 11,
+      "loss": 0.6084985971450806,
+      "validation_mean_macro_f1": 0.7994161307236016
+    },
+    {
+      "epoch": 12,
+      "loss": 0.5897749764578682,
+      "validation_mean_macro_f1": 0.8066422206313396
+    },
+    {
+      "epoch": 13,
+      "loss": 0.5953074199812752,
+      "validation_mean_macro_f1": 0.8062265225343981
+    },
+    {
+      "epoch": 14,
+      "loss": 0.5761311377797808,
+      "validation_mean_macro_f1": 0.8118952386605967
+    },
+    {
+      "epoch": 15,
+      "loss": 0.5592624570642198,
+      "validation_mean_macro_f1": 0.8116612948086501
+    }
+  ],
+  "test": {
+    "full": {
+      "accuracy": 0.9132998092595803,
+      "balanced_accuracy": 0.9107239740972939,
+      "macro_f1": 0.9112307672017597,
+      "confusion_matrix": [
+        [
+          1915,
+          3,
+          99
+        ],
+        [
+          62,
+          1859,
+          83
+        ],
+        [
+          138,
+          115,
+          1493
+        ]
+      ],
+      "per_class_f1": [
+        0.9269119070667957,
+        0.9339361969354434,
+        0.87284419760304
+      ]
+    },
+    "eeg": {
+      "accuracy": 0.911565805444772,
+      "balanced_accuracy": 0.9102415559931911,
+      "macro_f1": 0.9102926332958817,
+      "confusion_matrix": [
+        [
+          1891,
+          19,
+          107
+        ],
+        [
+          81,
+          1826,
+          97
+        ],
+        [
+          106,
+          100,
+          1540
+        ]
+      ],
+      "per_class_f1": [
+        0.9235653235653236,
+        0.924791086350975,
+        0.8825214899713467
+      ]
+    },
+    "empatica": {
+      "accuracy": 0.9048031905670193,
+      "balanced_accuracy": 0.9022765212849815,
+      "macro_f1": 0.9025664718465235,
+      "confusion_matrix": [
+        [
+          1917,
+          6,
+          94
+        ],
+        [
+          56,
+          1820,
+          128
+        ],
+        [
+          161,
+          104,
+          1481
+        ]
+      ],
+      "per_class_f1": [
+        0.9236328595519152,
+        0.9252669039145908,
+        0.8587996520730646
+      ]
+    },
+    "behavior": {
+      "accuracy": 0.7255071961158315,
+      "balanced_accuracy": 0.7171417968134061,
+      "macro_f1": 0.7150326099697626,
+      "confusion_matrix": [
+        [
+          1638,
+          153,
+          226
+        ],
+        [
+          264,
+          1612,
+          128
+        ],
+        [
+          364,
+          448,
+          934
+        ]
+      ],
+      "per_class_f1": [
+        0.7648844268036423,
+        0.7645245435143467,
+        0.6156888595912986
+      ]
+    },
+    "eeg_empatica": {
+      "accuracy": 0.903936188659615,
+      "balanced_accuracy": 0.9033375582356599,
+      "macro_f1": 0.9030012939610995,
+      "confusion_matrix": [
+        [
+          1871,
+          47,
+          99
+        ],
+        [
+          87,
+          1786,
+          131
+        ],
+        [
+          105,
+          85,
+          1556
+        ]
+      ],
+      "per_class_f1": [
+        0.917156862745098,
+        0.9107598164201938,
+        0.8810872027180068
+      ]
+    },
+    "eeg_behavior": {
+      "accuracy": 0.6641234610716144,
+      "balanced_accuracy": 0.6546706492287961,
+      "macro_f1": 0.6505414732735694,
+      "confusion_matrix": [
+        [
+          1455,
+          335,
+          227
+        ],
+        [
+          298,
+          1595,
+          111
+        ],
+        [
+          382,
+          584,
+          780
+        ]
+      ],
+      "per_class_f1": [
+        0.7008670520231214,
+        0.7060646303674192,
+        0.5446927374301676
+      ]
+    },
+    "empatica_behavior": {
+      "accuracy": 0.6166117565458644,
+      "balanced_accuracy": 0.6085822787199485,
+      "macro_f1": 0.605375588872442,
+      "confusion_matrix": [
+        [
+          1429,
+          276,
+          312
+        ],
+        [
+          289,
+          1369,
+          346
+        ],
+        [
+          496,
+          492,
+          758
+        ]
+      ],
+      "per_class_f1": [
+        0.6754904277948476,
+        0.661192948563149,
+        0.4794433902593295
+      ]
+    },
+    "eeg_bvp_gsr": {
+      "accuracy": 0.8999479798855557,
+      "balanced_accuracy": 0.8995075880322888,
+      "macro_f1": 0.8990838123056323,
+      "confusion_matrix": [
+        [
+          1875,
+          35,
+          107
+        ],
+        [
+          111,
+          1759,
+          134
+        ],
+        [
+          109,
+          81,
+          1556
+        ]
+      ],
+      "per_class_f1": [
+        0.9119649805447471,
+        0.9069347770043825,
+        0.8783516793677675
+      ]
+    },
+    "eeg_gsr_behavior": {
+      "accuracy": 0.5817582798682157,
+      "balanced_accuracy": 0.5639997318306463,
+      "macro_f1": 0.5299259700742466,
+      "confusion_matrix": [
+        [
+          1535,
+          303,
+          179
+        ],
+        [
+          372,
+          1511,
+          121
+        ],
+        [
+          681,
+          756,
+          309
+        ]
+      ],
+      "per_class_f1": [
+        0.6666666666666666,
+        0.6606908613904678,
+        0.2624203821656051
+      ]
+    }
+  },
+  "training_seconds": 61.13465332984924,
+  "notes": [
+    "The Empatica device mask jointly removes BVP/PPG, GSR, HR and IBI.",
+    "Test metrics are exploratory if this test split was previously inspected.",
+    "The model synthesizes no absent-modality values; it is a mask-aware direct classifier."
+  ]
+}
